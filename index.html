@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tillo project</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <img src="./src/assets/logo.png" alt="logo" class="logo" />
+        <form action="#" class="search">
+          <input type="text" class="search__input" placeholder="search hotel" />
+          <button class="search__button">
+            <svg class="search__icon">
+              <use xlink:href="./src/assets/SVG/magnifying-glass.svg"></use>
+            </svg>
+          </button>
+        </form>
+        <nav class="user__nav">
+          <div class="user__nav__icon-box">
+            <svg class="user__nav__icon">
+              <use xlink:href="./src/assets/SVG/bookmark.svg"></use>
+            </svg>
+            <span class="user__nav__notification">7</span>
+          </div>
+          <div class="user__nav__icon-box">
+            <svg class="user__nav__icon">
+              <use xlink:href="./src/assets/SVG/chat.svg"></use>
+            </svg>
+            <span class="user__nav__notification">13</span>
+          </div>
+          <div class="user__nav__user">
+            <img
+              src="./src/assets/user-1.jpg"
+              alt="userName"
+              class="user__nav__user-photo"
+            />
+            <span class="user__nav__text">Jonas</span>
+          </div>
+        </nav>
+      </header>
+      <div class="content">
+        <nav class="navigation">
+          <div class="slide__bar">
+            <ul class="slide-nav">
+              <li class="slide-nav__item slide-nav__item--active">
+                <a href="#" class="slide-nav__link">
+                  <svg class="slide-nav__icon">
+                    <use xlink:href="./src/assets/SVG/home.svg" />
+                  </svg>
+                  <span>Hotel</span>
+                </a>
+              </li>
+              <li class="slide-nav__item">
+                <a href="#" class="slide-nav__link">
+                  <svg class="slide-nav__icon">
+                    <use xlink:href="./src/assets/SVG/aircraft-take-off.svg" />
+                  </svg>
+                  <span>Flight</span>
+                </a>
+              </li>
+              <li class="slide-nav__item">
+                <a href="#" class="slide-nav__link">
+                  <svg class="slide-nav__icon">
+                    <use xlink:href="./src/assets/SVG/key.svg" />
+                  </svg>
+                  <span>Car Rentals</span>
+                </a>
+              </li>
+              <li class="slide-nav__item">
+                <a href="#" class="slide-nav__link">
+                  <svg class="slide-nav__icon">
+                    <use xlink:href="./src/assets/SVG/map.svg" />
+                  </svg>
+                  <span>Tours</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="legal">&copy; 2025 by trillo.All rights reserved.</div>
+        </nav>
+        <main class="hotel-view">
+          <div class="gallery">
+            <figure class="gallery__item">
+              <img
+                src="./src/assets/hotel-1.jpg"
+                alt="photo 1"
+                class="gallery__photo"
+              />
+            </figure>
+            <figure class="gallery__item">
+              <img
+                src="./src/assets/hotel-2.jpg"
+                alt="photo 2"
+                class="gallery__photo"
+              />
+            </figure>
+            <figure class="gallery__item">
+              <img
+                src="./src/assets/hotel-3.jpg"
+                alt="photo 3"
+                class="gallery__photo"
+              />
+            </figure>
+          </div>
+          <div class="over-view">
+            <h1 class="over-view__heading">Hotel las</h1>
+            <div class="over-View__star">
+              <svg class="over-view__star__icon">
+                <use xlink:href="./src/assets/SVG/star.svg" />
+              </svg>
+              <svg class="over-view__star__icon">
+                <use xlink:href="./src/assets/SVG/star.svg" />
+              </svg>
+              <svg class="over-view__star__icon">
+                <use xlink:href="./src/assets/SVG/star.svg" />
+              </svg>
+              <svg class="over-view__star__icon">
+                <use xlink:href="./src/assets/SVG/star.svg" />
+              </svg>
+              <svg class="over-view__star__icon">
+                <use xlink:href="./src/assets/SVG/star.svg" />
+              </svg>
+            </div>
+            <div class="over-view__location">
+              <svg class="over-view__location__icon">
+                <use xlink:href="./src/assets/SVG/location-pin.svg" />
+              </svg>
+              <button class="btn-inline">Hyderabad,Telangana</button>
+            </div>
+            <div class="over-view__rating">
+              <div class="over-view__rating--average">4.8</div>
+              <div class="over-view__rating--count">560 votes</div>
+            </div>
+          </div>
+          <div class="detail">
+            <div class="discription">
+              <p class="paragraph">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi
+                nisi dignissimos debitis ratione sapiente saepe. Accusantium
+                cumque, quas, ut corporis incidunt deserunt quae architecto
+                voluptate.
+              </p>
+              <p class="paragraph">
+                Accusantium cumque, quas, ut corporis incidunt deserunt quae
+                architecto voluptate delectus, inventore iure aliquid aliquam.
+              </p>
+              <ul class="list">
+                <li class="list__item">Close to beach</li>
+                <li class="list__item">Breakfast Included</li>
+                <li class="list__item">Free airport Shuttle</li>
+                <li class="list__item">Free wifi in all rooms</li>
+                <li class="list__item">Air conditioning and heating</li>
+                <li class="list__item">Pets allowed</li>
+                <li class="list__item">We will speak all languages</li>
+                <li class="list__item">Perfect for families</li>
+              </ul>
+              <div class="recomend">
+                <p class="recomend__count">
+                  Lucyand three aother friends recomended this hotel
+                </p>
+                <div class="recomend__friends">
+                  <img
+                    src="./src/assets/user-3.jpg"
+                    alt="photo of user"
+                    class="recomend__photo"
+                  />
+                  <img
+                    src="./src/assets/user-4.jpg"
+                    alt="photo of user"
+                    class="recomend__photo"
+                  />
+                  <img
+                    src="./src/assets/user-5.jpg"
+                    alt="photo of user"
+                    class="recomend__photo"
+                  />
+                  <img
+                    src="./src/assets/user-6.jpg"
+                    alt="photo of user"
+                    class="recomend__photo"
+                  />
+                </div>
+              </div>
+            </div>
+            <figure class="user-review">
+              <figure class="review">
+                <blackquote class="review__text">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga
+                  doloremque architecto dicta animi, totam, itaque officia ex.
+                </blackquote>
+                <figcaption class="review__user">
+                  <img src="./src/assets/user-1.jpg" alt="photo" class="review__user__photo">
+                  <div class="review__user__box">
+                    <p class="review__user__name">Nick Smith</p>
+                    <p class="review__user__date">feb 23rd 2025</p>
+                  </div>
+                  <div class="review__rating">7.8</div>
+                </figcaption>
+              </figure>
+              <figure class="review">
+                <blackquote class="review__text">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga
+                  doloremque architecto dicta animi, totam, itaque officia ex.
+                </blackquote>
+                <figcaption class="review__user">
+                  <img src="./src/assets/user-2.jpg" alt="photo" class="review__user__photo">
+                  <div class="review__user__box">
+                    <p class="review__user__name">Nick Smith</p>
+                    <p class="review__user__date">feb 23rd 2025</p>
+                  </div>
+                  <div class="review__rating">7.8</div>
+                </figcaption>
+              </figure>
+                <button class="btn-inline">Show All <span>&rarr;</span></button>
+            </figure>
+          </div>
+          <div class="cta">
+            <div class="cta__book-now">Good news we have 4 rooms left</div>
+            <button class="btn"><span class="btn__visible">book now</span><span class="btn__hidden">Only 4 Rooms left</span></button>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
